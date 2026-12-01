@@ -78,6 +78,7 @@ local apps = {
     { { "alt", "shift" }, "l", "Slack" },
     { { "alt", "shift" }, "s", "System Settings" },
     { { "alt", "shift" }, "t", "WezTerm" },
+    { { "alt", "shift" }, "v", "FortiClient" },
     { { "alt", "shift" }, "x", "Telegram" },
 }
 
