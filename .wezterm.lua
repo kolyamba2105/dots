@@ -18,11 +18,6 @@ config.font = wezterm.font({
 config.font_size = 16
 config.keys = {
     {
-        action = wezterm.action.DisableDefaultAssignment,
-        mods = "ALT",
-        key = "Enter",
-    },
-    {
         action = wezterm.action.ShowLauncherArgs({ flags = "WORKSPACES" }),
         mods = "SUPER",
         key = "p",
